@@ -1,0 +1,17 @@
+<p>Chắc hẳn các gôn thủ đang rất háo hức trở lại sân sau tầm khoảng thời gian ở nhà cách ly xã hội vì corona. Việc hết cách ly xã hội đồng nghĩa với việc các sân tập golf sẽ mở cửa trở lại và một số golfer sẽ được thoải nỗi nhớ với golf trong thời gian qua.</p>
+
+<p>trước đây vài ngày, danh sách một số sân golf có thể sẽ mở cửa sau khi hết cách ly xã hội đã được lan truyền trong giới cầu thủ Golf. Nhiều người đã tân trang, sửa chữa lại bộ <a href="https://gomgolf.vn/thiet-bi-golf/"><strong>thiết bị sân tập gôn</strong></a> đã được để lâu ngày trong nhà. Không những vậy, trước tình hình diễn biến phức tạp của đại dịch cúm thì chính phủ vẫn ra chỉ thị tiếp theo cách ly một xã hội số khu vực thêm một tuần nữa.</p>
+
+<p style="text-align:center"><img alt="Có nên mở cửa sân golf ngay sau khi hết cách ly xã hội" class="size-full wp-image-3000" src="http://gomgolfsimurator.com/wp-content/uploads/2020/04/co-nen-mo-cua-san-golf-ngay-sau-khi-het-cach-ly-xa-hoi-min.jpg" style="height:450px; width:600px" /></p>
+
+<p style="text-align:center">Có nên mở cửa sân tập gôn ngay sau khi hết cách ly xã hội</p>
+
+<p>Quyết định tiếp theo việc cách ly xã hội với một vài tỉnh là 1 quyết định hết sức khó khăn của Thủ Tướng. Chúng ta - các người vẫn còn có đủ nguồn tài chính để sẵn sàng cách ly thêm 1 tuần, 1 tháng, thậm trí là 2-3 tháng. Khi mà mỗi ngày trên thế giới vẫn có hàng ngàn ca nhiễm mới, hàng trăm người tử vong vì virut corona. Chúng ta tạm thời không lo chết đói thì đừng cuống lên để đi kiếm tiền và cá nhân nào cũng muốn một sự an toàn cho bản thân và gia đình thì hãy ở nhà. Vì thế, việc Thủ Tướng ra thông báo kéo dài thời gian cách ly thì chúng ta sẽ yên tâm hơn rất nhiều. Và nếu một số sân golf mini có mở cửa trở lại khi tình hình dịch cúm chưa thể kiểm soát như Hiện tại thì những hậu quả không thể lường trước được hoàn toàn có thể sẽ xảy ra. Vậy mở cửa sân golf trong thời điểm này liệu có đáng không? Trong khi, Hiện tại có quá nhiều vật dụng có thể giúp bạn cùng người thân chơi gôn tại nhà như: <strong><a href="http://gomgolfsimurator.com/wp-admin/index.php">phòng tập golf 3D trong nhà</a>, <a href="https://gomgolf.vn/khung-tap-golf/">khung lưới tập golf</a></strong>...</p>
+
+<p>Tôi nghĩ, bênh cạnh đó Thủ Tướng có gỡ bỏ lệnh cách ly thì chúng ta hãy nên chọn cách mà cá nhân cảm thấy an toàn nhất đó là: &quot; chỉ rời khỏi nhà khi thực sự cần thiết&quot;. Đây là ý thức của bạn chứ không phụ thuộc vào 1 lệnh nào cả. Hãy thực hành nó cho đến khi dịch virut corona đã được tiêu diệt hoàn toàn.</p>
+
+<p>Chúng ta đã rời sân gôn hơn 2 tuần qua và chắc hẳn có thêm một tuần hay một vài tháng nữa thì cũng hãy cố gắng &quot;nhịn&quot; sự thèm muốn của mình. Những sân gôn cũng có thể cố gắng chịu đựng thêm 1 chút sự thiệt hại trong thời gian tới để đảm bảo tình hình ổn định thật sự hãy trở lại. An toàn cho tất cả mọi người là điều thực sự cần thiết.</p>
+
+<p>Chắc hẳn là một số golfer đều đã biết là có 1 vài sân gôn đã bỏ qua cảnh cáo của Chính Phủ và mở cửa đón khách một cách không minh bạch. Khi bị lực lượng công dụng vào sân khắc phục thì lại lấy lý do nọ lý do kia. Điều đó chắc chắn không có gì vui vẻ, không có tính xây dựng khi cả nước đang cùng nhau chung tay chống đại dịch cúm. Nó chỉ làm xấu đi hình ảnh của môn thể thao đẳng cấp này. Bởi vậy, đừng vì lợi ích của một cá nhân, 1 tập thể mà làm tác động tới sự cố gắng của tất cả người dân trên cả nước.</p>
+
+<p>Hãy ở nhà và cố gắng chờ thêm nhé!</p>
